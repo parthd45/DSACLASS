@@ -10,5 +10,5 @@ def binary_search(arr,target):
         else:
             high=mid-1
     return -1
-num=[8,10,12,14]
-print("Binary Search Element:",binary_search(num,12))
+num=[10,12,13,14]
+print("BInary Search:",binary_search(num,13))
